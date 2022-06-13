@@ -24,8 +24,6 @@ Welcome to the SonicCellFX wiki!
 
 
 * Some screenshots
-[Test](https://drive.google.com/file/d/1eZfMcPDYPKCE9jZBb4rPirjT3VLQLV6A/view)
-
-![test2](https://drive.google.com/file/d/1eZfMcPDYPKCE9jZBb4rPirjT3VLQLV6A/view)
+[Screenshot 1](https://drive.google.com/file/d/1eZfMcPDYPKCE9jZBb4rPirjT3VLQLV6A/view)
 
 
