@@ -14,3 +14,14 @@ Welcome to the SonicCellFX wiki!
 5. Real-Time Computing
 
 * Who is it for?
+1. IT professional who aren’t expert programmers, but need to throw a script together now and then to get their job done. 
+2. For scientist and engineer who need a “virtual supercomputer” for parallel processing on a distributed system. 
+3. For system managers and network administrators who need to manage computers on a broad network.
+
+* Hardware And Software Requirements
+1. Java from 1.8 to 18 (as the time of this writing)
+2. Tested on Windows, Linux, and Max
+3. Recommend 128MB of memory
+
+
+
